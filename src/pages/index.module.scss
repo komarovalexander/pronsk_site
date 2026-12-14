@@ -141,4 +141,10 @@
         border-radius: 10px;
         margin-bottom: 60px;
     }
+
+    .rowTextHeader {
+        font-size: clamp(28px, 9vw, 60px);
+        overflow-wrap: break-word;
+        hyphens: auto;
+    }
 }

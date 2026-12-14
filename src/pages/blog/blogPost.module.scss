@@ -27,4 +27,8 @@
         font-size: clamp(24px, 7.5vw, 30px);
         line-height: 1.2;
     }
+
+    .article img {
+        height: auto !important;
+    }
 }

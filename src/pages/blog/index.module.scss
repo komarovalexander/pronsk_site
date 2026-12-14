@@ -516,6 +516,12 @@
         padding: 23px 22px;
     }
 
+    .featuredContent h2 {
+        font-size: 22px;
+        overflow-wrap: break-word;
+        hyphens: auto;
+    }
+
     .topics {
         margin-top: 30px;
     }

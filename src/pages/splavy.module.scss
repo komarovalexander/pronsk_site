@@ -405,8 +405,11 @@
 
     .buttonMain,
     .buttonRoutes {
-        width: 100%;
-        max-width: 285px;
+        box-sizing: border-box;
+        width: 285px;
+        max-width: 100%;
+        padding-left: 16px;
+        padding-right: 16px;
     }
 
     .columnReverseMobile {
@@ -421,11 +424,16 @@
         font-size: 26px;
         letter-spacing: 5px;
         margin-bottom: 20px;
+        padding: 0 16px;
     }
 
     .row {
         flex-direction: column;
         gap: 20px;
+    }
+
+    .rowText {
+        max-width: 100%;
     }
 
     .routesRow {

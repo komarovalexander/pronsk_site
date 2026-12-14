@@ -141,6 +141,10 @@
   margin: 0 10px;
 }
 
+.pageContent {
+  padding: 0 20px;
+}
+
 .raceDetails {
   display: flex;
   justify-content: space-between;
@@ -484,8 +488,11 @@
 
   .buttonMain,
   .buttonRoutes {
-    width: 100%;
-    max-width: 285px;
+    box-sizing: border-box;
+    width: 285px;
+    max-width: 100%;
+    padding-left: 16px;
+    padding-right: 16px;
   }
 
   .columnReverseMobile {
@@ -500,6 +507,7 @@
     font-size: 26px;
     letter-spacing: 5px;
     margin-bottom: 20px;
+    padding: 0 16px;
   }
 
   .row {
@@ -579,6 +587,14 @@
     flex-flow: column-reverse;
   }
 
+  .footer {
+    padding: 24px 20px;
+  }
+
+  .footerBottom {
+    align-items: center;
+  }
+
   .footerLinks {
     flex-direction: column;
   }
@@ -600,5 +616,11 @@
 
   .imageContainer {
     margin-top: 40px;
+  }
+}
+
+@media (max-width: 360px) {
+  .mainBannerText1 {
+    letter-spacing: 5px;
   }
 }

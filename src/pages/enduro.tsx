@@ -136,7 +136,7 @@ const EnduroPage = () => (
     <div className={container} id='race'>
       <h2 className={`${rowHeader} headerFont`} style={{ marginBottom: 20 }}>Эндуро-Гонка «Косопузые», Пронск, лес Шарки </h2>
 
-      <div style={{ maxWidth: 800, margin: '0 auto 30px', fontSize: 18, textAlign: 'center' }}>
+      <div style={{ maxWidth: 800, margin: '0 auto 30px', padding: '0 20px', fontSize: 18, textAlign: 'center' }}>
         <p style={{ fontSize: 22, fontWeight: 600, marginBottom: 10 }}>Гонка 5–6 сентября 2026 года прошла!</p>
         <p style={{ marginTop: 0 }}>
           Спасибо гонщикам, зрителям и партнёрам — всем, кто был с нами в лесу Шарки.
@@ -208,7 +208,7 @@ const EnduroPage = () => (
           />
         </div>
         <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
-          <p style={{ fontSize: 18, textAlign: 'justify', paddingTop: 20, paddingBottom: 0 }}>
+          <p style={{ fontSize: 18, textAlign: 'justify', padding: '20px 20px 0' }}>
             Это не приглашение на пикник — это вызов. Здесь проверяют
             не только технику, но и тебя: насколько готов идти до конца, когда трасса ломает планы.
           </p>

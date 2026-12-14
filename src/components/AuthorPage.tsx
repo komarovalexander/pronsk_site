@@ -6,6 +6,7 @@ import {
   breadcrumb,
   breadcrumbItem,
   container,
+  pageContent,
 } from '../pages/splavy/splavy_detail.module.scss';
 
 type AuthorPageProps = {
@@ -45,24 +46,26 @@ const AuthorPage = ({ slug, name, role, description, vkUrl }: AuthorPageProps) =
             <li className={breadcrumbItem} aria-current='page'>{name}</li>
           </ol>
         </nav>
-        <h1>{name}</h1>
-        <p><strong>{role}</strong></p>
-        <p>{description}</p>
-        {vkUrl && <p><a href={vkUrl} target='_blank' rel='noreferrer'>Профиль автора ВКонтакте</a></p>}
+        <div className={pageContent}>
+          <h1>{name}</h1>
+          <p><strong>{role}</strong></p>
+          <p>{description}</p>
+          {vkUrl && <p><a href={vkUrl} target='_blank' rel='noreferrer'>Профиль автора ВКонтакте</a></p>}
 
-        <section>
-          <h2>Статьи автора</h2>
-          <ul style={{ listStyle: 'none', padding: 0 }}>
-            {articles.map((article: any) => (
-              <li key={article.frontmatter.slug} style={{ marginBottom: 24 }}>
-                <h3 style={{ marginBottom: 8 }}>
-                  <Link to={`/blog/${article.frontmatter.slug}/`}>{article.frontmatter.title}</Link>
-                </h3>
-                <p style={{ margin: 0 }}>{article.frontmatter.description}</p>
-              </li>
-            ))}
-          </ul>
-        </section>
+          <section>
+            <h2>Статьи автора</h2>
+            <ul style={{ listStyle: 'none', padding: 0 }}>
+              {articles.map((article: any) => (
+                <li key={article.frontmatter.slug} style={{ marginBottom: 24 }}>
+                  <h3 style={{ marginBottom: 8 }}>
+                    <Link to={`/blog/${article.frontmatter.slug}/`}>{article.frontmatter.title}</Link>
+                  </h3>
+                  <p style={{ margin: 0 }}>{article.frontmatter.description}</p>
+                </li>
+              ))}
+            </ul>
+          </section>
+        </div>
       </div>
     </Layout>
   );
