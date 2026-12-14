@@ -9,6 +9,7 @@ import {
   buttonMain,
   buttonRoutes,
   buttons,
+  cardsRow,
   columnReverseMobile,
   container,
   darkBack,
@@ -325,7 +326,7 @@ const pronya = () => (
         Также может быть интересно
       </h2>
       <div
-        className={row}
+        className={`${row} ${cardsRow}`}
         style={{ alignItems: 'start' }}
       >
         <OneDay />

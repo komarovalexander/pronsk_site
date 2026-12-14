@@ -2,6 +2,7 @@ import React, { CSSProperties } from 'react';
 import {
   breadcrumb,
   breadcrumbItem,
+  cardsRow,
   container,
   mainBanner,
   mainBannerText,
@@ -62,7 +63,7 @@ const company = () => (
 
     <div className={container}>
       <div className="container text">
-        <h2 style={{ textAlign: 'center' }}>🌟 Почему стоит выбрать сплав на байдарках для корпоратива?</h2>
+        <h2 style={{ textAlign: 'center', padding: '0 16px' }}>🌟 Почему стоит выбрать сплав на байдарках для корпоратива?</h2>
         <div className={row}>
           <div>
             <p style={{ fontSize: '18px', textAlign: "justify" }}>✅ Наше мероприятие на байдарках способствует
@@ -93,7 +94,7 @@ const company = () => (
 
     <div className={container}>
       <h2 id="routes" className={`${rowHeader} headerFont`}>Также у нас имеются регулярные групповые походы:</h2>
-      <div className={row} style={{ alignItems: 'start' }}>
+      <div className={`${row} ${cardsRow}`} style={{ alignItems: 'start' }}>
         <OneDay />
         <DayNight />
         <TwoDays />

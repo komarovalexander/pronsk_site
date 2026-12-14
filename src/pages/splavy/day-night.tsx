@@ -3,6 +3,7 @@ import { foodConfig, routesConfig, splavyVideoMain } from '../../config';
 import {
   breadcrumb,
   breadcrumbItem,
+  cardsRow,
   container,
   grayBack,
   mainBanner,
@@ -190,7 +191,7 @@ const DayNightPage = () => (
       <h2 id='routes' className={`${rowHeader} headerFont`}>
         Также может быть интересно
       </h2>
-      <div className={row} style={{ alignItems: 'start' }}>
+      <div className={`${row} ${cardsRow}`} style={{ alignItems: 'start' }}>
         <OneDay />
         <TwoDays />
       </div>

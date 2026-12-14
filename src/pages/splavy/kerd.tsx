@@ -8,6 +8,7 @@ import {
   buttonMain,
   buttonRoutes,
   buttons,
+  cardsRow,
   columnReverseMobile,
   container,
   darkBack,
@@ -249,7 +250,7 @@ const kerd = () => {
           Также может быть интересно
         </h2>
         <div
-          className={row}
+          className={`${row} ${cardsRow}`}
           style={{ alignItems: 'start' }}
         >
           <DayNight />

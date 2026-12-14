@@ -16,7 +16,7 @@
 .rowTextHeader {
     margin: 1.33em 0;
     font-family: molodo;
-    font-size: 60px;
+    font-size: 56px;
     color: #2D2D2D;
 
     a {
@@ -105,6 +105,10 @@
 
     .mainBannerText3P {
         max-width: 700px;
+    }
+
+    .rowTextHeader {
+        font-size: clamp(36px, 5vw, 56px);
     }
 }
 

@@ -80,6 +80,7 @@
     letter-spacing: 10px;
     text-align: center;
     margin-bottom: 50px;
+    padding: 0 16px;
 }
 
 .container {
@@ -90,7 +91,7 @@
 
 .routesRow {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 60px;
     align-items: start;
     margin: 0 10px;
@@ -124,6 +125,7 @@
 .partnerRow {
     align-items: center;
     justify-content: center;
+    flex-wrap: wrap;
 }
 
 .partner {
@@ -209,6 +211,7 @@
 .buttons {
     margin: 35px auto;
     display: flex;
+    flex-wrap: wrap;
     gap: 40px;
     justify-content: center;
     align-items: center;
@@ -225,8 +228,9 @@
     color: #FF7B22;
     text-decoration: none;
     cursor: pointer;
-    width: auto;
-    width: 220px;
+    box-sizing: border-box;
+    width: 350px;
+    max-width: 100%;
     margin: 20px 0;
 }
 
@@ -424,7 +428,6 @@
         font-size: 26px;
         letter-spacing: 5px;
         margin-bottom: 20px;
-        padding: 0 16px;
     }
 
     .row {
