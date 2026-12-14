@@ -44,6 +44,7 @@ const Seo = ({
       <html lang='ru' />
       <title>{metaTitle}</title>
       <meta name='description' content={metaDescription} />
+      <meta name='color-scheme' content='only light' />
       {noindex && <meta name='robots' content='noindex, nofollow' />}
       <link rel='canonical' href={canonicalUrl} />
       <meta property='og:site_name' content={siteTitle} />

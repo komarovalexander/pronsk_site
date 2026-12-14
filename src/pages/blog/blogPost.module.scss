@@ -1,0 +1,30 @@
+.article {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    padding: 0 10px;
+    overflow-wrap: break-word;
+
+    img,
+    iframe {
+        max-width: 100%;
+    }
+
+    pre,
+    table {
+        display: block;
+        max-width: 100%;
+        overflow-x: auto;
+    }
+}
+
+@media (max-width: 750px) {
+    .article {
+        padding: 0;
+    }
+
+    .article h1 {
+        font-size: clamp(24px, 7.5vw, 30px);
+        line-height: 1.2;
+    }
+}

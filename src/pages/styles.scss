@@ -20,9 +20,15 @@
 }
 
 
+:root {
+    color-scheme: only light;
+}
+
 body {
     overflow: auto;
     font-family: system-ui, -apple-system, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #302d29;
+    background: #fff;
     padding: 0;
     margin: 0;
 }

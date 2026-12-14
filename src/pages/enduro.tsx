@@ -27,6 +27,7 @@ import {
   mainBannerText1,
   mainBannerText3,
   mainBannerText3P,
+  raceDetails,
   row,
   rowHeader,
   rowImage,
@@ -166,7 +167,7 @@ const EnduroPage = () => (
             /></div>
           <div style={{ flex: 1, marginBottom: 20 }}>
             <div className={rowText} style={{ maxWidth: 'none' }}>
-              <div style={{ marginBottom: 20, display: 'flex', justifyContent: 'space-between', gap: 20 }}>
+              <div className={raceDetails}>
                 <div className={feature}>
                   <h3 className={featureHeader}>
                     Следующая гонка</h3>

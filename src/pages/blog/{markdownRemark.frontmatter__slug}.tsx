@@ -9,6 +9,7 @@ import {
 } from '../splavy/splavy_detail.module.scss';
 import Layout from '../../components/Layout';
 import Seo from '../../components/Seo';
+import { article } from './blogPost.module.scss';
 
 export default function BlogPostTemplate({ data }: any) {
   const { markdownRemark, allMarkdownRemark } = data;
@@ -32,7 +33,7 @@ export default function BlogPostTemplate({ data }: any) {
       </div>
       <div className={container} style={{ paddingTop: 0 }}>
         <div className={row}>
-          <article>
+          <article className={article}>
             <h1>{frontmatter.title}</h1>
             <p>
               Опубликовано: {frontmatter.date}
