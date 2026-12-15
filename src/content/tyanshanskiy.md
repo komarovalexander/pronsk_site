@@ -43,7 +43,7 @@ sources:
 
 
 
-<img src="/images/tyanshanskiy-2.png"  width="350"/>
+<img src="/images/tyanshanskiy-2.webp" width="350" height="467" loading="lazy" decoding="async" alt="Памятник Петру Петровичу Тянь-Шаньскому"/>
 
 <i>Памятник Пётру Петровичу Семёнову Тянь-Шанскому на Аллее путешественников в Рязани</i>
 

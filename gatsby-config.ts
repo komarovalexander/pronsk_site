@@ -44,6 +44,8 @@ const config: GatsbyConfig = {
               // the content container as this plugin uses this as the
               // base for generating different widths of each image.
               maxWidth: 590,
+              quality: 80,
+              withWebp: { quality: 80 },
               linkImagesToOriginal: false
             }
           },
@@ -71,7 +73,6 @@ const config: GatsbyConfig = {
         path: `${__dirname}/src/content`,
       },
     },
-    `gatsby-transformer-remark`,
   ]
 };
 

@@ -2,9 +2,9 @@ import * as React from 'react';
 
 import { container, header, links, linksMenu, menuButton } from './Navigation.module.scss';
 
-import gerbImage from '../images/герб.png';
 import menuImage from '../images/menu.svg';
 import { useLocation } from '@reach/router';
+import { StaticImage } from 'gatsby-plugin-image';
 
 const Navigation = () => {
   const location = useLocation();
@@ -17,7 +17,7 @@ const Navigation = () => {
         color: '#4D3E37'
       }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: 10, padding: 20 }}>
-          <img src={gerbImage} alt="В Пронске" height={90} width={55} style={{ marginLeft: 2 }} />
+          <StaticImage src="../images/Герб.png" alt="В Пронске" height={90} width={55} style={{ marginLeft: 2 }} placeholder="none" loading="eager" />
           <div style={{
             fontWeight: 'bold',
             fontSize: 32,

@@ -5,7 +5,7 @@ title: 'Лаврентий Загоскин - Великий мореплава�
 description: 'Лаврентий Загоскин: биография мореплавателя и исследователя, служба в Русской Америке, экспедиции на Аляску и географические открытия.'
 section: 'seafarers'
 additionalSections: ['local-people']
-image: '/images/zagoskin.png'
+image: '/images/zagoskin.webp'
 author: 'anastasia-sarycheva'
 categories: ['people']
 related: ['golovnin', 'kruzenshtern', 'avinov']
@@ -16,7 +16,7 @@ sources:
 
 Это статья написана в память о Лаврентий Алексеевиче Загоскине, Русском Колумбе, открывавшему неизведанные ранее земли Русской Америки.  
 
-<img src="/images/zagoskin.png" alt="Лаврентий Алексеевич Загоскин" width="350"/>
+<img src="/images/zagoskin.webp" alt="Лаврентий Алексеевич Загоскин" width="350" height="470" decoding="async"/>
 
 <blockquote>
 Лаврентий Загоскин- писатель учёный <br/>
@@ -118,7 +118,7 @@ sources:
 > *Российский путешественник Фёдор Конюхов*
 
 
-<img src="/images/konyhov-zagoskin.png" alt="Федор Конюхов - фото у памятника Лаврентию Загоскину" width="350"/>
+<img src="/images/konyhov-zagoskin.webp" alt="Федор Конюхов - фото у памятника Лаврентию Загоскину" width="350" height="484" loading="lazy" decoding="async"/>
 
 
 ---

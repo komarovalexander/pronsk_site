@@ -12,7 +12,7 @@ related: ['krasnaya-shkola', 'fon-der-viz', 'pronsk']
 
 В начале октября прошлой осени, идя на Покровский бугор, в кустах мы обнаружили старый забор школы, сказать что мы удивились - ничего не сказать, и подумали: «Надо тут что-то сделать».
 
-<img style="height: 400px" src="https://sun9-56.userapi.com/impg/cyd-p2tQxp1ks_46DHMGBIZyLhBgpwB-Mw3SNQ/64FMGai1eSI.jpg?size=960x1280&quality=95&sign=145e57b81ce11eb14d8ed66d2fc133e1&type=album"/>
+<img style="height: 400px; width: auto" src="/images/zabor/intro.webp" width="300" height="400" loading="lazy" decoding="async" alt="Фрагмент старого забора Красной школы"/>
 
 <br/>
 
@@ -21,16 +21,16 @@ related: ['krasnaya-shkola', 'fon-der-viz', 'pronsk']
 Забегая вперед, вот что у нас вышло:
 
 <div style="display:flex; gap: 10px">
-<div>
+<div style="flex: 1; min-width: 0">
 До:
 
-![](https://sun9-9.userapi.com/impg/2jv6DpWu9HOhOCaxTJIpA9LFNjkcbdROmtgvUQ/ewu0qbPBFdI.jpg?size=1280x960&quality=95&sign=942ff7701f5a7297a93d1e75f5c90552&type=album)
+![Старый забор Красной школы до восстановления](images/zabor/01.jpg)
 
 </div>
-<div>
+<div style="flex: 1; min-width: 0">
 После:
 
-![](https://sun9-66.userapi.com/impg/FcrD48drtFsYjiZec5pGMmH4e50aX5UCrMkb9A/QcvXeQfOBK0.jpg?size=1280x960&quality=95&sign=9ef495ed71efbec0d74090e6c91da2f4&type=album)
+![Фрагмент забора Красной школы после восстановления](images/zabor/02.jpg)
 
 </div>
 </div>
@@ -47,8 +47,8 @@ _Поэтому наша цель была не просто построить 
 
 ## Информационная Табличка
 
-![](https://sun9-66.userapi.com/impg/8cogWtJiWB66C6ikqJEjsCYvV3BqPFLjo-n0bg/L9_P2FcrbSY.jpg?size=2560x1792&quality=95&sign=5c601b8349384758f6e50dfc4271f72b&type=album)
-<a target="_blank" href="/фондервиз-школа-забор.PNG">ссылка на оригинал</a>
+![Информационная табличка о Красной школе](images/zabor/03.jpg)
+<a target="_blank" rel="noreferrer" href="/images/fon-der-viz-school-board.webp">увеличенная версия, 228 КБ</a> · <a target="_blank" rel="noreferrer" href="/фондервиз-школа-забор.PNG">оригинал PNG, 22,6 МБ</a>
 
 Табличку я начал разрабатывать еще осенью - нужно было собрать все данные, структурировать их, выделить основное, и предложить более детальное ознакомления тем, кто заинтересовался.
 
@@ -62,7 +62,7 @@ _Поэтому наша цель была не просто построить 
 
 Распечатав табличку, еще по осени, я отложил её до весны, и она так и стояла на полу у меня в доме в Пронске, но уже тогда было ощущение что дело пошло.
 
-![](https://sun9-55.userapi.com/impg/II-__xDICy43stQw8hJENXFEFDmz1--xyhqCig/0J5D4rxbL0Y.jpg?size=1280x960&quality=95&sign=7ee411b2692bd4cf6c88ec599c7eaf9d&type=album)
+![Информационная табличка перед установкой](images/zabor/04.jpg)
 
 ## Согласования
 
@@ -87,23 +87,23 @@ _Поэтому наша цель была не просто построить 
 На Пронской пилораме был закуплен свежий необработанный прямоугольный штакетник 2,5х5см. Который сначала высушили, потом обработали рубанком, сделали в виде колышков как на старых фото и покрасили. Кстати хотелось бы упомянуть, что тут уже к нам присоединились и помогали наши друзья школьники младших классов: Илья Курбатов, Эмиль, Антоха, Женёк и Колян.
 
 <div style="display:flex; gap: 10px">
-<div>
+<div style="flex: 1; min-width: 0">
 После закупки:
 
-![](https://sun9-51.userapi.com/impg/Hc23ZgRQdERFpEKCc8714-pMeWidyqdZy8TgqA/ED_G8Z75-3A.jpg?size=1280x960&quality=95&sign=3a7bc4b7c0d5748a2c29f79036cd0d48&type=album)
+![Штакетник после закупки](images/zabor/05.jpg)
 
 </div>
-<div>
+<div style="flex: 1; min-width: 0">
 После обработки:
 
-![](https://sun9-38.userapi.com/impg/VJxgHzqA8-TslxYiWBX4qjR14YlJ7bN0hONFIQ/hYEU_gc6pRc.jpg?size=1280x960&quality=95&sign=68bbbae5701bda5d8c476db889721ea0&type=album)
+![Окрашенный штакетник после обработки](images/zabor/06.jpg)
 
 </div>
 </div>
 
 На Пронской Металлобазе была заказана подставка под табличку, её там же и покрасили, очень удобно.
 
-<img style="max-height: 400px" src="https://sun9-26.userapi.com/impg/pl9e6S3VXxKT_RD0MGAjmO-KsQML_kg1vHUEGQ/mKAjZ96HcCc.jpg?size=1280x1008&quality=95&sign=bd8e929634cf6801e28fa467e23f87f0&type=album"/>
+<img style="max-height: 400px" src="/images/zabor/stand.webp" width="508" height="400" loading="lazy" decoding="async" alt="Подставка под информационную табличку"/>
 
 <br/>
 <br/>

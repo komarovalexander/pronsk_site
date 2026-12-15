@@ -5,7 +5,6 @@ import Layout from '../components/Layout';
 import Seo from '../components/Seo';
 import vk from '../images/vk.svg';
 import telegram from '../images/telegram.svg';
-import enduroLogo from '../images/enduro/logo.png';
 import {
   breadcrumb,
   breadcrumbItem,
@@ -105,7 +104,7 @@ const EnduroPage = () => (
         <div className={container}>
           <div className={mainBannerText} style={{ marginTop: 0 }}>
             <div className={header}>
-              <img src={enduroLogo} className={logo} alt='Enduro Пронск «Косопузые»' style={{ height: 200, opacity: 0.75 }} />
+              <StaticImage src={'../images/enduro/logo.png'} className={logo} alt='Enduro Пронск «Косопузые»' height={200} style={{ opacity: 0.75 }} placeholder="none" loading="eager" />
             </div>
             <div className={`${mainBannerText1} headerFont`}>
               <h1 style={{ margin: 0 }}>Enduro Пронск «Косопузые»</h1>

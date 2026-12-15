@@ -31,7 +31,6 @@ import { HeadFC } from 'gatsby';
 import Layout from '../components/Layout';
 import Seo from '../components/Seo';
 import { StaticImage } from 'gatsby-plugin-image';
-import gerbImage from '../images/герб.png';
 import telegram from '../images/telegram.svg';
 import vk from '../images/vk.svg';
 import max from '../images/max.svg';
@@ -161,7 +160,7 @@ const IndexPage = () => {
       </div>
 
       <div className={footer} >
-        <div><img src={gerbImage} className={logo} alt="Пронские сплавы логотип" /></div>
+        <div><StaticImage src={'../images/Герб.png'} className={logo} alt="Герб Пронска" height={90} width={55} placeholder="none" /></div>
         <div className={footerLinks} >
           <a href="/splavy/">Пронские сплавы</a>
           <a href="/enduro/">Эндуро</a>

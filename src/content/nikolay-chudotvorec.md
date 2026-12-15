@@ -4,7 +4,7 @@ date: '2026-04-21'
 title: 'Николай Чудотворец — покровитель путешественников и моряков'
 description: 'Почему Николая Чудотворца считают покровителем путешественников и моряков: предания, почитание святого и связь с культурой мореплавателей.'
 section: 'seafarers'
-image: '/images/nikolay_chudotvorec.png'
+image: '/images/nikolay_chudotvorec.webp'
 author: 'anastasia-sarycheva'
 categories: ['history', 'people']
 related: ['konyukhov', 'sedov', 'lazarev']
@@ -13,7 +13,7 @@ sources:
     url: 'https://ru.wikipedia.org/wiki/Николай_Чудотворец'
 ---
 
-<img style="height: 400px" src="/images/nikolay_chudotvorec.png"/>
+<img style="height: 400px; width: auto" src="/images/nikolay_chudotvorec.webp" width="357" height="400" decoding="async" alt="Святитель Николай Чудотворец"/>
 
 На сегодняшний день, трудно найти святого, которого более него почитают в православии. Николай Чудотворец помогает многим людям. Девушки обращаются к нему, чтобы успешно выйти замуж. Учащиеся просят помочь освоить науки, а люди в возрасте -крепкого здоровья. Также Николай Угодник считается покровителем всех путешественников и моряков. Церкви с его именем часто строили около пристани.
 
